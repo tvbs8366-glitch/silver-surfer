@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Surfer — The web, readable again</title>
+<meta name="description" content="A big-text, high-contrast start page for elderly and low-vision users. Date, weather, news, and big buttons. Free, no sign-in, no ads.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="light" data-size="large">
+<header class="topbar">
+  <div class="brand">🌅 Silver Surfer</div>
+  <div class="controls">
+    <button id="btn-smaller" type="button" title="Smaller text">A−</button>
+    <button id="btn-bigger" type="button" title="Bigger text">A＋</button>
+    <button id="btn-theme" type="button" data-i18n="theme">🌙 Dark</button>
+    <button id="btn-contrast" type="button" data-i18n="contrast">◐ Contrast</button>
+    <button id="btn-lang" type="button">中文</button>
+  </div>
+</header>
+
+<main>
+  <section class="clock card">
+    <div id="date" class="date">—</div>
+    <div id="time" class="time">—:—</div>
+    <div id="greeting" class="greeting" data-i18n="greeting">Good day</div>
+  </section>
+
+  <section class="weather card">
+    <h2 data-i18n="weather">Weather</h2>
+    <div class="weather-row">
+      <label for="city" data-i18n="city">City</label>
+      <select id="city">
+        <option value="34.05,-118.25">Los Angeles</option>
+        <option value="39.90,116.40">Beijing 北京</option>
+        <option value="40.71,-74.00">New York</option>
+        <option value="51.50,-0.12">London</option>
+      </select>
+    </div>
+    <div id="weather-now" class="weather-now">…</div>
+    <div id="weather-note" class="note"></div>
+  </section>
+
+  <section class="news card">
+    <div class="news-head">
+      <h2 data-i18n="news">Today's news</h2>
+      <div class="news-actions">
+        <button id="btn-read" type="button" data-i18n="read">🔊 Read aloud</button>
+        <button id="btn-stop" type="button" data-i18n="stop" disabled>■ Stop</button>
+      </div>
+    </div>
+    <div id="news-updated" class="note"></div>
+    <ul id="news-list" class="news-list"></ul>
+  </section>
+
+  <section class="links card">
+    <h2 data-i18n="quick">Quick links</h2>
+    <div class="link-grid">
+      <a class="big-btn" href="https://www.youtube.com" target="_blank" rel="noopener">▶ YouTube</a>
+      <a class="big-btn" href="https://mail.google.com" target="_blank" rel="noopener">✉ Gmail</a>
+      <a class="big-btn" href="https://www.google.com" target="_blank" rel="noopener">🔍 Google</a>
+      <a class="big-btn" href="https://www.wikipedia.org" target="_blank" rel="noopener">📖 Wikipedia</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="footer">Silver Surfer — free, no sign-in, no ads, no tracking. A resurrection of iGoogle and Google Reader for readers with tired eyes.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
